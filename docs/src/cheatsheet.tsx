@@ -98,5 +98,6 @@ const mappings = [
   { line: 44, task: 'Go to code', action: 'Go to type definition', key: '<A-LeftMouse>', modes: ['n'], command: 'goto_thing("type_definition")' },
   { line: 45, task: 'Go to code', action: 'Go to definition', key: 'gd', modes: ['n'], command: 'goto_thing("definition")' },
   { line: 47, task: 'Go to code', action: 'Hover', key: '<leader>cI', modes: ['n'], command: 'vim.lsp.buf.hover()' },
+  { line: 50, task: 'Word editing', action: 'Delete previous word', key: '<C-BS>', modes: ['i'], command: '<C-w>' },
 ];
 const tasks = [...new Set(mappings.map((mapping) => mapping.task))];

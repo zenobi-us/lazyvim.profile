@@ -45,3 +45,6 @@ map("n", "<A-LeftMouse>", function() goto_thing("type_definition") end, { desc =
 map("n", "gd", function() goto_thing("definition") end, { desc = "Go to definition" })
 
 map("n", "<leader>cI", vim.lsp.buf.hover, { desc = "Hover" })
+
+-- Keep this nonrecursive so word deletion bypasses the Ctrl+W close mapping.
+map("i", "<C-BS>", "<C-w>", { desc = "Delete previous word" })

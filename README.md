@@ -8,13 +8,26 @@ rm -rf ~/.config/nvim
 git clone https://github.com/zenobi-us/lazyvim.profile.git ~/.config/nvim
 ```
 
+## Notes
+
+### Markdown rendering
+
 Markdown code fences render with full-width backgrounds using `render-markdown.nvim`.
 Markdown language features use `markdown-oxide`, which must be available on `$PATH`.
+
+## Images
 
 Snacks image rendering is enabled in `lua/plugins/image.lua`.
 Use a terminal with Kitty graphics protocol support, such as Kitty or Ghostty.
 ImageMagick (`magick`) is required for non-PNG formats.
 Run `:checkhealth snacks` to check image-rendering dependencies and terminal support.
+
+## Deleting words
+
+In Insert mode, `Ctrl+Backspace` deletes the previous word.
+`Ctrl+W` closes the current buffer in Normal, Insert, and Visual modes.
+The terminal must send distinct sequences for `Ctrl+Backspace` and `Ctrl+W`.
+In Herdr's `keys.json`, use `"ctrl-backspace": "send:\u001b[127;5u"` under `"terminal"`, not `"send:\u0017"` (`Ctrl+W`).
 
 ## Website deployment
 

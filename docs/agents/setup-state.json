@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "tracker-setup-state/v2",
+  "version": "2.0.0",
+  "copierVersion": "9.15.1",
+  "templateHash": "ca9dd7de695c6f7b476a747f2454c55facf178ef6cfe40c07a80a8bc14280eaf",
+  "answers": {
+    "schemaVersion": "tracker-setup-answers/v2",
+    "tracker_backend": "local-markdown",
+    "integration_method": "squash",
+    "integration_via": "direct",
+    "domain_mode": "single",
+    "triage_enabled": true,
+    "triage_labels": {
+      "needs-triage": "needs-triage",
+      "needs-info": "needs-info",
+      "ready-for-agent": "ready-for-agent",
+      "ready-for-human": "ready-for-human",
+      "wontfix": "wontfix"
+    },
+    "domains": []
+  },
+  "files": [
+    {
+      "path": "/var/home/zenobius/.config/nvim/AGENTS.md",
+      "root": "/var/home/zenobius/.config/nvim",
+      "hash": "aa301c60152a229f81b5f9831c46aae5d329219bdd8c98b823a559f388d1a6dd",
+      "kind": "region"
+    },
+    {
+      "path": "/var/home/zenobius/.config/nvim/CONTEXT-MAP.md",
+      "root": "/var/home/zenobius/.config/nvim",
+      "hash": "39a8dc462928ea27109970f0a6d4d78b9b3da335de25603225aa736d6a0f5aad",
+      "kind": "region"
+    },
+    {
+      "path": "/var/home/zenobius/.config/nvim/docs/adr/index.md",
+      "root": "/var/home/zenobius/.config/nvim",
+      "hash": "301d7836ebbe49d4a67fd06486d218aadcfff00b54e94ec103a7a170eb6f604a",
+      "kind": "region"
+    },
+    {
+      "path": "/var/home/zenobius/.config/nvim/docs/agents/domain.md",
+      "root": "/var/home/zenobius/.config/nvim",
+      "hash": "addb8cc1e8060929fac72dc8900f4f68c29841234695236191513c23b96b27a0",
+      "kind": "file"
+    },
+    {
+      "path": "/var/home/zenobius/.config/nvim/docs/agents/issue-tracker.md",
+      "root": "/var/home/zenobius/.config/nvim",
+      "hash": "9bae742117a928608d6e007fbcd22419790fbd62f0c378420e56c945da73d210",
+      "kind": "file"
+    },
+    {
+      "path": "/var/home/zenobius/.config/nvim/docs/agents/triage-labels.md",
+      "root": "/var/home/zenobius/.config/nvim",
+      "hash": "a5e6d582b5684effda71e806b1e726b0fea86e2679e7fd7315a5c80cdde5e060",
+      "kind": "file"
+    },
+    {
+      "path": "/var/home/zenobius/.config/nvim/tracker/index.md",
+      "root": "/var/home/zenobius/.config/nvim",
+      "hash": "0e1cbe096ce68b8d680234120a56593c0310330ef7ea49dafde98a18f28efcb6",
+      "kind": "region"
+    }
+  ],
+  "directories": [
+    "/var/home/zenobius/.config/nvim/tracker/initiatives",
+    "/var/home/zenobius/.config/nvim/tracker/tickets"
+  ]
+}
